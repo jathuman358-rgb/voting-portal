@@ -1,0 +1,98 @@
+body {
+    font-family: 'Arial', sans-serif;
+    background: linear-gradient(to right, #6dd5fa, #ffffff);
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.container {
+    background-color: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+    text-align: center;
+    width: 95%;
+    max-width: 600px;
+}
+
+input[type="text"] {
+    padding: 10px;
+    width: 60%;
+    margin: 15px 0;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 16px;
+    text-transform: uppercase;
+}
+
+button {
+    padding: 10px 20px;
+    background-color: #3498db;
+    color: white;
+    font-size: 16px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+button:hover {
+    background-color: #2980b9;
+}
+
+.error {
+    color: red;
+    margin-top: 10px;
+}
+
+.message {
+    color: green;
+    margin-top: 10px;
+}
+
+.candidates {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+    margin: 20px 0;
+}
+
+.candidate {
+    background-color: #f1f1f1;
+    padding: 10px;
+    border-radius: 10px;
+    cursor: pointer;
+    border: 2px solid transparent;
+    transition: 0.3s;
+    text-align: center;
+}
+
+.candidate.selected {
+    border-color: #3498db;
+    background-color: #d4edff;
+}
+
+.candidate img {
+    width: 100%;
+    max-width: 120px;
+    border-radius: 50%;
+    margin-bottom: 10px;
+}
+
+.candidate-name {
+    font-weight: bold;
+    font-size: 16px;
+}
+
+.candidate-party {
+    font-size: 14px;
+    margin-top: 5px;
+    padding: 3px 6px;
+    border-radius: 5px;
+    color: white;
+    display: inline-block;
+}
